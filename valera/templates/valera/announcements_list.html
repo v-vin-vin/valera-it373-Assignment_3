@@ -1,0 +1,16 @@
+{% extends 'valera/base.html' %}
+
+{% block title %}Announcements{% endblock %}
+
+{% block content %}
+<h1>Announcements</h1>
+{% if announcements %}
+    <ul>
+    {% for ann in announcements %}
+        <li><a href="{% url 'announcement_detail' ann.id %}">{{ ann.title }}</a> ({{ ann.created_at|date:"Y-m-d" }})</li>
+    {% endfor %}
+    </ul>
+{% else %}
+    <p>No announcements yet.</p>
+{% endif %}
+{% endblock %}

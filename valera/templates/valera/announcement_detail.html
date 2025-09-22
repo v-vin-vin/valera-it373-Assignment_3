@@ -1,0 +1,29 @@
+{% extends 'valera/base.html' %}
+
+{% block title %}{{ announcement.title }}{% endblock %}
+
+{% block content %}
+<h1>{{ announcement.title }}</h1>
+<p><em>Posted on: {{ announcement.created_at|date:"Y-m-d H:i" }}</em></p>
+<div id="content" style="max-height: 100px; overflow: hidden; transition: max-height 0.3s ease;">
+    {{ announcement.content|linebreaks }}
+</div>
+<button id="toggle" style="margin-top: 10px;">Read more</button>
+
+<script>
+    const content = document.getElementById('content');
+    const button = document.getElementById('toggle');
+    let expanded = false;
+
+    button.addEventListener('click', () => {
+        if (expanded) {
+            content.style.maxHeight = '100px';
+            button.textContent = 'Read more';
+        } else {
+            content.style.maxHeight = 'none';
+            button.textContent = 'Show less';
+        }
+        expanded = !expanded;
+    });
+</script>
+{% endblock %}

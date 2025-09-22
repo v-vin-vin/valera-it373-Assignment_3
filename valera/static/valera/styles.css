@@ -1,0 +1,94 @@
+/* Basic reset and fonts */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Dark gray background */
+    color: #e0e0e0; /* Light gray text */
+}
+
+nav {
+    background-color: #1e1e1e; /* Darker navbar */
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff; /* White links */
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #bbbbbb; /* Slight gray on hover */
+}
+
+h1 {
+    color: #4a90e2; /* Keep blue for accents */
+    text-align: center;
+    margin-top: 20px;
+}
+
+p, ul {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    background-color: #1e1e1e; /* Dark card background */
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3); /* Subtle shadow for depth */
+}
+
+ul li a {
+    color: #4a90e2; /* Blue links */
+    text-decoration: none;
+}
+
+ul li a:hover {
+    text-decoration: underline;
+    color: #357abd; /* Darker blue on hover */
+}
+
+/* Detail page styles */
+#content {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #1e1e1e; /* Dark content background */
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    color: #e0e0e0; /* Light text */
+}
+
+#toggle {
+    display: block;
+    margin: 10px auto;
+    padding: 10px 20px;
+    background-color: #4a90e2; /* Blue button */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#toggle:hover {
+    background-color: #357abd; /* Darker blue on hover */
+}
+
+em {
+    color: #aaaaaa; /* Muted gray for dates */
+    font-size: 0.9em;
+}
